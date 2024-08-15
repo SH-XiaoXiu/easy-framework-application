@@ -90,7 +90,6 @@ public class EasyApplication {
         Set<String> scanPackage = new LinkedHashSet<>();
         scanPackage.addAll(loadOrder);
         scanPackage.addAll(loadFactories);
-        System.out.println(scanPackage);
         for (String s : scanPackage) {
             application.context.scan(s);
         }
